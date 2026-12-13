@@ -18,13 +18,18 @@
 </div>
 <script>
 function year() {
-    const year = document.getElementById("year").value || "";
-    if (year.trim() === "") {
+    const input = document.getElementById("year").value || "";
+    if (input.trim() === "") {
         alert("không nhập năm thì tính bằng gì ??:D??");
         return;
     }
 
-    year = parseInt(year);
+    const year = parseInt(input);
+    if (Number.isNaN(year)) {
+        alert("Nhập số đi man!");
+        return
+    }
+    
     if (year % 4 === 0) {
         if (year % 100 !== 0) {
             alert("năm " + year + " nhuận rồi man!");
