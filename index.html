@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>nhuận hay không nhuận nói một lời?</title>
+    <title>Nhuận hay không nhuận nói một lời?</title>
 </head>
 <body>
-<h1 align="center">kiểm tra năm nhuận</h1>
+<h1 align="center">Kiểm tra năm nhuận</h1>
 <br>
 <div style="font-size: 30px; text-align: center;">
     <form>
@@ -20,7 +20,7 @@
 function year() {
     const input = document.getElementById("year").value || "";
     if (input.trim() === "") {
-        alert("không nhập năm thì tính bằng gì ??:D??");
+        alert("Không nhập năm thì tính bằng gì ??:D??");
         return;
     }
 
@@ -32,17 +32,17 @@ function year() {
     
     if (year % 4 === 0) {
         if (year % 100 !== 0) {
-            alert("năm " + year + " nhuận rồi man!");
+            alert("Năm " + year + " nhuận rồi man!");
             return
         }
     }
     if (year % 100 === 0) {
         if (year % 400 === 0) {
-            alert("năm " + year + " nhuận rồi man!");
+            alert("Năm " + year + " nhuận rồi man!");
             return
         }
     }
-    alert("năm " + year + " không phải năm nhuận đâu man!");
+    alert("Năm " + year + " không phải năm nhuận đâu man!");
     return;
 }
 </script>
